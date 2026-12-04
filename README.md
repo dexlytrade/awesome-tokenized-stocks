@@ -97,7 +97,8 @@ Self-custodial apps to trade tokenized stocks & RWAs from your phone.
 | **Kraken (xStocks)** | iOS / Android / Web | Solana | Trade xStocks tokenized equities | 🟢 Live | [kraken.com](https://www.kraken.com/) |
 | **CopyHype** | Telegram (iOS / Android / Desktop) | Hyperliquid | Trade stock, gold and index perps inside Telegram from $2, or copy traders who do; non-custodial wallet, free 7-day practice | 🟢 Live | [copyhype.family](https://copyhype.family/) |
 | **The River** 🆕 | Web (phone / desktop browser) | Base, Robinhood Chain | Compares the same stock's ST0x, Coinbase and Robinhood tokens with the fee included and sends a buy to the lowest price you may use; 325 stocks; market, limit and recurring buys from your own wallet (keys never held); River fee at most 0.10%, shown before signing; free agent API + MCP server | 🟢 Live | [app.theriver.markets](https://app.theriver.markets/) |
-| **Perpex** | iOS / Android / Web | Hyperliquid | Self-custodial app for Hyperliquid perps and **HIP-3 stock, index, commodity and pre-IPO markets**, with wallet analysis and copy trading | 🟢 Live | [perpex.co](https://perpex.co/markets/hip-3) |
+| **chaotic.markets** 🆕 | Web (phone / desktop browser) | Solana, Hyperliquid spot, Robinhood Chain, Base | Buy a basket of tokenized stocks, ETFs, gold and T-bills in one click from your own wallet (non-custodial); every swap is simulated before the wallet signs; zero platform fee; not available to US visitors. Disclosure: added by the chaotic.markets team | 🟢 Live | [chaotic.markets](https://www.chaotic.markets/) |
+| **Perpex** | iOS / Android / Web | Hyperliquid | Trade **HIP-3 stock, index, commodity and pre-IPO perps** | 🟢 Live | [perpex.co](https://perpex.co/markets/hip-3) |
 
 > Building a tokenized-stocks app? Open a PR to add it here.
 
@@ -158,6 +159,7 @@ RWA perps and synthetics rely on high-quality equity/commodity price feeds.
 - [**Artemis**](https://artemis.xyz/) — Cross-chain analytics including RWA sectors.
 - [**Tokenized**](https://tokenized.so/) — Research directory comparing tokenized stocks, stablecoins and commodities by underlying asset, issuer, backing model and network, with links to issuer sources.
 - [**RWA Space**](https://rwaspace.app/) — Research terminal and catalog connecting underlying assets, tokenized issuances, observed markets, source documents, and pricing methodology.
+- [**AlphaYou — Hyperliquid markets**](https://alphayou.net/hyperliquid) — Free research pages for Hyperliquid stock, oil, gold, index and currency perps: 24/7 prices, which US stocks tracked traders hold, and a $5M+ whale feed. Research only. Disclosure: added by the AlphaYou team.
 
 ---
 
