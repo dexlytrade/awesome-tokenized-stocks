@@ -98,6 +98,7 @@ Self-custodial apps to trade tokenized stocks & RWAs from your phone.
 | **CopyHype** | Telegram (iOS / Android / Desktop) | Hyperliquid | Trade stock, gold and index perps inside Telegram from $2, or copy traders who do; non-custodial wallet, free 7-day practice | 🟢 Live | [copyhype.family](https://copyhype.family/) |
 | **The River** 🆕 | Web (phone / desktop browser) | Base, Robinhood Chain | Compares the same stock's ST0x, Coinbase and Robinhood tokens with the fee included and sends a buy to the lowest price you may use; 325 stocks; market, limit and recurring buys from your own wallet (keys never held); River fee at most 0.10%, shown before signing; free agent API + MCP server | 🟢 Live | [app.theriver.markets](https://app.theriver.markets/) |
 | **chaotic.markets** 🆕 | Web (phone / desktop browser) | Solana, Hyperliquid spot, Robinhood Chain, Base | Buy a basket of tokenized stocks, ETFs, gold and T-bills in one click from your own wallet (non-custodial); every swap is simulated before the wallet signs; zero platform fee; not available to US visitors. Disclosure: added by the chaotic.markets team | 🟢 Live | [chaotic.markets](https://www.chaotic.markets/) |
+| **Perpex** | iOS / Android / Web | Hyperliquid | Trade **HIP-3 stock, index, commodity and pre-IPO perps** | 🟢 Live | [perpex.co](https://perpex.co/markets/hip-3) |
 
 > Building a tokenized-stocks app? Open a PR to add it here.
 
