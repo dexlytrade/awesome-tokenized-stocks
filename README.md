@@ -69,6 +69,7 @@ Trade equity/commodity price exposure as perpetual futures — leverage, 24/7, n
 | **Gains Network (gTrade)** | FX, equities, commodities, crypto | Polygon, Arbitrum, Base | 150x on stocks/forex via gToken vaults | 🟢 Live | [gains.trade](https://gains.trade/) |
 | **Helix (Injective)** | iAssets — tokenized stocks & RWA perps | Injective | On-chain orderbook for RWA perps | 🟢 Live | [helixapp.com](https://helixapp.com/) |
 | **Synthetix** | Synths (historically sEquities) | Optimism, Base | Debt-pool synthetics powering multiple frontends | 🟢 Live | [synthetix.io](https://synthetix.io/) |
+| **CallPut** | Synthetic call and put spreads on 22 US stocks and ETFs | Base, Robinhood Chain | | 🟢 Live | [callput.app](https://callput.app) |
 
 ---
 
